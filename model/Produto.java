@@ -1,7 +1,7 @@
 package ControleDeEstoque.model;
 
 public class Produto {
-    Produto[] produtos = Produto[];
+    Produto[] produtos;
     public String nome;
     public int valor;
 
@@ -16,15 +16,15 @@ public class Produto {
             return novoProduto;
         }
         else{
-            System.out.print("");
+            System.out.print("não foi possível criar o produto");
+            return null;
         }
     }
     
-    public static Produto mostrarProdutos(Produto[]){
+    public static void mostrarProdutos(Produto[] produtos){
         for(int i = 0; i < produtos.length; i++){
-            return Produto[produtos];
+            System.out.println(produtos[i].nome + "" + produtos[i].valor);
         }
     }
+
 }
-
-
