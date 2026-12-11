@@ -1,4 +1,4 @@
-package com.guilherme.controleestoque.adapter.input.web;
+package ControleDeEstoque.src.main.java.com.guilherme.controleestoque.adapter.web;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -13,3 +13,5 @@ public class TesteController {
         return "Controle de estoque funcionando!";
     }
 }
+
+//adapter web, como uma requisição entra/trabalha

@@ -1,4 +1,4 @@
-package ControleDeEstoque.model;
+package ControleDeEstoque.src.main.java.com.guilherme.controleestoque.domain.model;
 
 public class Produto {
     Produto[] produtos;
@@ -28,3 +28,5 @@ public class Produto {
     }
 
 }
+
+//oque é o produto e quais regras de negócio ele possui

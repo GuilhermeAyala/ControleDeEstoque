@@ -25,3 +25,8 @@ Modelagem Básica (O Core do Sistema)
 • Banco de Dados e Migrations: PostgreSQL com Flyway para versionar a criação das tabelas.
 • Documentação: SpringDoc OpenAPI (Swagger) para testar todos os endpoints de movimentação visualmente.
 • Testes: JUnit 5 + Mockito para testar as regras de bloqueio de saldo e Testcontainers para testar as transações reais no banco.
+
+5. Arquitetura 
+Domain - regra de negócio 
+Application - caso de uso 
+Adapter - Entrada e Saída

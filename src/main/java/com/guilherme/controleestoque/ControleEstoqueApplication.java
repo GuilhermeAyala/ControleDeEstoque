@@ -1,4 +1,4 @@
-package com.guilherme.controleestoque;
+package ControleDeEstoque.src.main.java.com.guilherme.controleestoque;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
