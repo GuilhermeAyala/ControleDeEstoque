@@ -1,18 +1,20 @@
-package ControleDeEstoque.src.main.java.com.guilherme.controleestoque.domain.model;
+package com.guilherme.controleestoque.domain.model;
 
 public class Produto {
     Produto[] produtos;
     public String nome;
     public int valor;
+    public ProdutoStatus statusProduto;
 
-    public Produto(String nome, int valor){
+    public Produto(String nome, int valor, ProdutoStatus statusProduto){
         this.nome = nome;
         this.valor = valor;
+        this.statusProduto = statusProduto;
     }
 
-    public static Produto criarProduto(String nome, int valor){
-        if(nome != null && valor != 0){
-            Produto novoProduto = new Produto(nome, valor);
+    public static Produto criarProduto(String nome, int valor, ProdutoStatus statusProduto){
+        if(nome != null && valor != 0 && statusProduto != null){
+            Produto novoProduto = new Produto(nome, valor, statusProduto);
             return novoProduto;
         }
         else{
@@ -23,7 +25,7 @@ public class Produto {
     
     public static void mostrarProdutos(Produto[] produtos){
         for(int i = 0; i < produtos.length; i++){
-            System.out.println(produtos[i].nome + "" + produtos[i].valor);
+            System.out.println(produtos[i].nome + "" + produtos[i].valor + "" + produtos[i].statusProduto);
         }
     }
 
